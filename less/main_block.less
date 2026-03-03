@@ -1,0 +1,88 @@
+.main_block{
+    width: 100%;
+    background: #124;
+    color: #fff;
+    padding-bottom: 80px;
+
+    .container{
+        width: 1234px;
+        margin: 0 auto;
+
+        header{
+            width: 100%;
+            padding-top: 20px;
+            margin-bottom: 60px;
+            .flex_s;
+
+            .logo{
+                font-weight: 600;
+                font-size: 18px;
+            }
+            menu{
+                width: 450px;
+                .flex_s;
+                a{
+                    font-weight: 500;
+                    color: #ddd;
+                    transition: 0.3s;
+                    &:hover{
+                        color: #ffc947;
+                    }
+                }
+            }
+            aside{
+                span{
+
+                }
+                button{
+                    .btn;
+                    margin-left: 40px;
+                }
+            }
+        }
+        .content{
+           .flex_s;
+            article{
+                width: 620px;
+                h1{
+                    font-family: var(--second-family);
+                    font-weight: 500;
+                    font-size: 100px;
+                    color: #efefef;
+                    margin-bottom: 20px;
+                    >span{
+                        color: #ffc947;
+                        font-weight: 500;
+                        span{
+                            width: 91px;
+                            height: 5px;
+                            border-bottom: 7px solid #ffc947;
+                            display: inline-block;
+                        }
+                    }
+                }
+                p{
+                    .txt;
+                    width: 479px;
+                    margin-bottom: 30px;
+                }
+                button{
+                    .btn;
+                    margin-bottom: 30px;
+                }
+                aside{
+                    .flex_c;
+                    justify-content: flex-start;
+                    span{
+                        font-weight: 500;
+                        color: #d6d6d6;
+                        margin-right: 20px;
+                    }
+                    svg{
+                        margin-left: 20px;
+                    }
+                }
+            }
+        }
+    }
+}

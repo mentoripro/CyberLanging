@@ -1,0 +1,61 @@
+// Переменные, на чистом CSS
+:root {
+	--red2: #ea5f5c;
+    --font-family: "Inter", sans-serif;
+    --second-family: "Space Grotesk", sans-serif;
+}
+
+// Миксины
+.main_title{
+    font-family: var(--second-family);
+    font-weight: 500;
+    font-size: 40px;
+    color: #1e1e1e;
+}
+.txt{
+    font-weight: 500;
+    color: #7c7c7c;
+}
+.btn{
+    font-weight: 500;
+    color: #fff;
+    border-radius: 4px; 
+    background: #f23935;
+    padding: 12px 22px;
+    transition: 0.3s;
+    &:hover{
+        background: #b82320;
+    }
+}
+.flex_s{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.flex_c{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+// reset (Сброс стилей)
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: inherit;
+    font-size: 100%;
+    font-weight: 400;
+    list-style: none;
+    border: none;
+}
+
+body, a, button, input, textarea{
+    font-family: var(--font-family);
+}
+
+
+
+
+
